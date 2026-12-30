@@ -1,0 +1,278 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* =========================================================
+   Semantic Light Theme Tokens (when <html> has .light / no .dark)
+   ========================================================= */
+:root {
+  color-scheme: light;
+  --bg-canvas: #f8fafc;
+  --bg-sidebar: #f1f5f9;
+  --bg-bar: #ffffff;
+  --bg-pane: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-surface-2: #eef2f6;
+  --bg-hover: #e2e8f0;
+  --border-subtle: #dbe2ea;
+  --border-input: #cbd5e1;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-fg: #ffffff;
+  --accent-soft-bg: #dbeafe;
+  --accent-border: #93c5fd;
+  --accent-text: #1d4ed8;
+  --accent-ring: #2563eb;
+  --status-success: #059669;
+  --status-success-bg: #d1fae5;
+  --status-warning: #d97706;
+  --status-warning-bg: #fef3c7;
+  --status-danger: #dc2626;
+  --status-danger-bg: #fee2e2;
+  --timer-track: #dbeafe;
+  --logo-core: #ffffff;
+  --scrollbar-thumb: #cbd5e1;
+  --scrollbar-thumb-hover: #94a3b8;
+}
+
+/* =========================================================
+   Semantic Dark Theme Tokens (default for Si Pencatat)
+   ========================================================= */
+:root.dark {
+  color-scheme: dark;
+  --bg-canvas: #09090b;
+  --bg-sidebar: #0f1117;
+  --bg-bar: #0f1117;
+  --bg-pane: #09090b;
+  --bg-surface: #11141c;
+  --bg-surface-2: #161b26;
+  --bg-hover: #1b2232;
+  --border-subtle: #222838;
+  --border-input: #2b3347;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #94a3b8;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-fg: #ffffff;
+  --accent-soft-bg: #111c38;
+  --accent-border: #1e3a8a;
+  --accent-text: #93c5fd;
+  --accent-ring: #3b82f6;
+  --status-success: #10b981;
+  --status-success-bg: rgba(16, 185, 129, 0.14);
+  --status-warning: #f59e0b;
+  --status-warning-bg: rgba(245, 158, 11, 0.14);
+  --status-danger: #ef4444;
+  --status-danger-bg: rgba(239, 68, 68, 0.14);
+  --timer-track: #172554;
+  --logo-core: #ffffff;
+  --scrollbar-thumb: #272d3d;
+  --scrollbar-thumb-hover: #3b445c;
+}
+
+/* =========================================================
+   Additional Color Theme Variants (Biru, Ungu, Hijau)
+   ========================================================= */
+:root.dark[data-theme="blue"] {
+  color-scheme: dark;
+  --bg-canvas: #061121;
+  --bg-sidebar: #08162b;
+  --bg-bar: #071426;
+  --bg-pane: #061121;
+  --bg-surface: #0b1e38;
+  --bg-surface-2: #102847;
+  --bg-hover: #17345a;
+  --border-subtle: #1d3c63;
+  --border-input: #275080;
+  --text-primary: #f0f9ff;
+  --text-secondary: #bae6fd;
+  --text-muted: #7dd3fc;
+  --accent: #0284c7;
+  --accent-hover: #0369a1;
+  --accent-fg: #ffffff;
+  --accent-soft-bg: #0c2a4d;
+  --accent-border: #0369a1;
+  --accent-text: #7dd3fc;
+  --accent-ring: #38bdf8;
+  --timer-track: #0c2a4d;
+  --scrollbar-thumb: #1e426d;
+  --scrollbar-thumb-hover: #2d5c94;
+}
+
+:root.dark[data-theme="purple"] {
+  color-scheme: dark;
+  --bg-canvas: #110a1f;
+  --bg-sidebar: #160d29;
+  --bg-bar: #140b24;
+  --bg-pane: #110a1f;
+  --bg-surface: #1c1233;
+  --bg-surface-2: #241840;
+  --bg-hover: #302054;
+  --border-subtle: #382561;
+  --border-input: #4c3382;
+  --text-primary: #faf5ff;
+  --text-secondary: #e9d5ff;
+  --text-muted: #c084fc;
+  --accent: #9333ea;
+  --accent-hover: #7e22ce;
+  --accent-fg: #ffffff;
+  --accent-soft-bg: #2a164d;
+  --accent-border: #7e22ce;
+  --accent-text: #d8b4fe;
+  --accent-ring: #a855f7;
+  --timer-track: #2e1065;
+  --scrollbar-thumb: #3c2766;
+  --scrollbar-thumb-hover: #53378c;
+}
+
+:root.dark[data-theme="green"] {
+  color-scheme: dark;
+  --bg-canvas: #051510;
+  --bg-sidebar: #071c15;
+  --bg-bar: #061812;
+  --bg-pane: #051510;
+  --bg-surface: #0b261d;
+  --bg-surface-2: #103327;
+  --bg-hover: #164234;
+  --border-subtle: #1c4f3e;
+  --border-input: #256952;
+  --text-primary: #ecfdf5;
+  --text-secondary: #a7f3d0;
+  --text-muted: #6ee7b7;
+  --accent: #059669;
+  --accent-hover: #047857;
+  --accent-fg: #ffffff;
+  --accent-soft-bg: #0a3326;
+  --accent-border: #047857;
+  --accent-text: #6ee7b7;
+  --accent-ring: #10b981;
+  --timer-track: #064e3b;
+  --scrollbar-thumb: #1b5240;
+  --scrollbar-thumb-hover: #26735a;
+}
+
+@layer base {
+  html {
+    font-size: 16px;
+    overflow-x: clip;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.5;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    overflow-x: clip;
+    max-width: 100%;
+  }
+
+  img,
+  video,
+  canvas,
+  svg,
+  iframe {
+    max-width: 100%;
+  }
+}
+
+.theme-transition {
+  transition:
+    background-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    color 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pane-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.pane-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.pane-scroll::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 9999px;
+}
+
+.pane-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes modalPop {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-modal-pop {
+  animation: modalPop 200ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes msgIn {
+  0% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-msg-in {
+  animation: msgIn 180ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes drawerIn {
+  0% {
+    opacity: 0;
+    transform: translateX(-16px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-drawer-in {
+  animation: drawerIn 200ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-modal-pop,
+  .animate-msg-in,
+  .animate-drawer-in,
+  .theme-transition {
+    animation: none;
+    transition: none;
+  }
+}

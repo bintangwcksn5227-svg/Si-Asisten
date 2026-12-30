@@ -1,0 +1,6 @@
+{
+  "name": "MyBudakGw",
+  "description": "Asisten produktivitas split-screen lokal dengan chatbot bahasa alami, jadwal & pengingat otomatis, timer fokus belajar 25 menit, dan catatan uang saku harian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
